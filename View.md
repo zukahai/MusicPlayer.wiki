@@ -1,1 +1,1 @@
-https://zukahai.github.io/MusicPlay/
+https://zukahai.github.io/MusicPlayer/
